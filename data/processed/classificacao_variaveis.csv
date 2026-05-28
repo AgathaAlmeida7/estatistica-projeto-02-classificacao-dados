@@ -1,7 +1,0 @@
-Variavel,Tipo de variavel,Escala,Descricao
-Idade,Quantitativa contínua,Razão,Pode assumir valores decimais ao longo do tempo
-Numero de filhos,Quantitativa discreta,Razão,Representa contagem inteira de filhos
-Curso,Qualitativa nominal,Nominal,Representa categorias sem hierarquia
-Nivel de satisfação,Qualitativa ordinal,Ordinal,Representa categorias  com ordem
-Temperatura,Quantitativa contínua,Intervalar,"Possui intervalos iguais,mas sem zero absoluto"
-Altura,Quantitativa contínua,Razão,Pode assumir medidas contínuas
